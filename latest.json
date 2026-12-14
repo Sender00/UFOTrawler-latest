@@ -1,1 +1,1 @@
-{"version": "2.69.3", "url": "https://github.com/Sender00/UFOTrawler/releases/latest", "note": "The update notice now shows when you open the app, with a Check for updates link."}
+{"version": "2.70.0", "url": "https://github.com/Sender00/UFOTrawler/releases/latest", "note": "Update now: from this version the app updates itself.", "app": {"file": "updates/UFOTrawler-2.70.0.zip", "sha256": "722a91ede6757581034d4a7619556db9dcd823cf3e9290eb2aa4d0a61959880b", "runtime": 1}}

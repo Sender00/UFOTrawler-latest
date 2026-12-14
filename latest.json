@@ -1,1 +1,1 @@
-{"version": "2.70.0", "url": "https://github.com/Sender00/UFOTrawler/releases/latest", "note": "Update now: from this version the app updates itself.", "app": {"file": "updates/UFOTrawler-2.70.0.zip", "sha256": "722a91ede6757581034d4a7619556db9dcd823cf3e9290eb2aa4d0a61959880b", "runtime": 1}}
+{"version": "2.71.0", "url": "https://github.com/Sender00/UFOTrawler/releases/latest", "note": "A proper updating screen, with what's new.", "app": {"file": "updates/UFOTrawler-2.71.0.zip", "sha256": "d667fa55abbfc5a1cfc37d0ec9beeab2f742881121c631eb8e0367f950ab8ec2", "runtime": 1}}
